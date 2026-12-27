@@ -44,7 +44,6 @@ disableKinds = ["taxonomy", "term"]
     socura = "https://socura.co.uk"
     linkedin = "https://www.linkedin.com/in/jamiebrummell/"
     bluesky = "https://bsky.app/profile/jamieb.com"
-    github = "https://github.com/jamie-b"
     medium = "https://medium.com/@jamiebrummell"
 
 [outputs]

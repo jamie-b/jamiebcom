@@ -16,16 +16,8 @@
       if (toggle) {
         toggle.addEventListener('click', function () {
           var root = document.documentElement;
-          var current = root.getAttribute('data-theme');
-          var prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
-          var next;
-          if (current === 'dark') {
-            next = 'light';
-          } else if (current === 'light') {
-            next = 'dark';
-          } else {
-            next = prefersDark ? 'light' : 'dark';
-          }
+          var current = root.getAttribute('data-theme') || 'dark';
+          var next = current === 'light' ? 'dark' : 'light';
           root.setAttribute('data-theme', next);
           try { localStorage.setItem('theme', next); } catch (e) {}
           toggle.setAttribute('aria-label', next === 'dark' ? 'Switch to light mode' : 'Switch to dark mode');
