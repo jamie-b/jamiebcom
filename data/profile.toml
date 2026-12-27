@@ -35,7 +35,7 @@ detail = "Recognised for developing a cyber-attack simulation environment adopte
 period = "2019 — Present"
 company = "Socura"
 role = "Chief Technology Officer & Founder"
-summary = "Co-founded Socura to deliver calm, cloud-native 24/7 Managed Detection and Response from a UK-based, CREST-accredited SOC. Lead technical strategy, detection engineering, and service innovation — including DRAE (Detection Rule Automation Engine) and CymruSOC, the UK's first national-level SOC."
+summary = "Co-founded Socura to deliver calm, cloud-native 24/7 Managed Detection and Response from a UK-based, CREST-accredited SOC. Lead technical strategy, detection engineering, and service innovation — including DRAE (Detection and Response Agentic Engine) and CymruSOC, the UK's first national-level SOC."
 
 [[experience]]
 period = "2015 — 2019"
