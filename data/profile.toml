@@ -1,0 +1,116 @@
+speaker_bio = [
+  "Jamie Brummell is the Founder and Chief Technology Officer of Socura, a UK-based Managed Detection and Response (MDR) provider ranked among the fastest-growing MSSPs globally and operator of CymruSOC, Wales' National Security Operations Centre.",
+  "With over 25 years of experience spanning multinational organisations, security vendors, and systems integrators — including senior leadership roles at Palo Alto Networks and Block Solutions — Jamie works with boards, CISOs, architects, and analysts to manage cyber risk and build resilient security operations.",
+  "A GIAC Advisory Board member and active GCFA and GCIH holder, Jamie's specialities include SOC/MDR platform and detection engineering, digital forensics, incident response, threat hunting, Oxford commas, and referring to himself in the third person."
+]
+
+[[awards]]
+year = "2026"
+title = "Top 50 Most Ambitious Business Leaders"
+issuer = "LDC & The Times"
+detail = "Jointly recognised with Socura CEO Andrew Kays from more than 620 UK nominations."
+url = "https://www.ldc.co.uk/top-50/andrew-kays-and-jamie-brummell/"
+
+[[awards]]
+year = "2026"
+title = "EY Entrepreneur Of The Year — UK Regional Finalist"
+issuer = "EY"
+detail = "Named joint South region finalist alongside Andrew Kays for scaling Socura's cloud-native MDR platform."
+url = "https://www.ey.com/en_uk/newsroom/2026/04/ey-entrepreneur-of-the-year-2026-regional-finalists"
+
+[[awards]]
+year = "2024"
+title = "Project of the Year — CymruSOC"
+issuer = "Computing Security Awards"
+detail = "Awarded for Wales' National Security Operations Centre, delivered by Socura in partnership with the Welsh Government."
+url = "https://socura.co.uk/blogs/cymrusoc-named-project-of-the-year-at-computing-security-awards-2024"
+
+[[awards]]
+year = "2019"
+title = "Trailblazer Award"
+issuer = "Palo Alto Networks"
+detail = "Recognised for developing a cyber-attack simulation environment adopted across the global systems engineering team."
+
+[[experience]]
+period = "2019 — Present"
+company = "Socura"
+role = "Chief Technology Officer & Founder"
+summary = "Co-founded Socura to deliver calm, cloud-native 24/7 Managed Detection and Response from a UK-based, CREST-accredited SOC. Lead technical strategy, detection engineering, and service innovation — including DRAE (Detection Rule Automation Engine) and CymruSOC, the UK's first national-level SOC."
+
+[[experience]]
+period = "2015 — 2019"
+company = "Palo Alto Networks"
+role = "Senior Systems Engineer & vCISO"
+summary = "SecOps-focused technical leader supporting global insurance and financial services organisations. Public speaker, media-trained spokesperson, CISO mentee, member of the vCISO team, and participant in the Black Hat Europe NOC."
+  [[experience.subroles]]
+  period = "2018 – 2019"
+  title = "Senior Systems Engineer and vCISO"
+  [[experience.subroles]]
+  period = "2015 – 2018"
+  title = "Systems Engineer"
+
+[[experience]]
+period = "2006 — 2015"
+company = "Block Solutions"
+role = "Security Practice Lead"
+summary = "Led cyber security solution development, go-to-market strategy, high-touch pre-sales engagement, technical design, and bid leadership across nearly nine years."
+  [[experience.subroles]]
+  period = "2009 – 2015"
+  title = "Security Practice Lead"
+  [[experience.subroles]]
+  period = "2007 – 2009"
+  title = "Security Architect"
+  [[experience.subroles]]
+  period = "2006 – 2007"
+  title = "Security Consultant"
+
+[[experience]]
+period = "2005 — 2006"
+company = "Communisis"
+role = "Senior Security Analyst"
+summary = "Enterprise security operations, risk management, and defensive engineering."
+
+[[experience]]
+period = "2000 — 2005"
+company = "Cable & Wireless"
+role = "Network and Security Specialist"
+summary = "Network and security engineering across large-scale telecommunications and enterprise environments."
+
+[[boards]]
+org = "GIAC Advisory Board"
+role = "Board Member"
+period = "2019 — Present"
+
+[[boards]]
+org = "International Information Integrity Institute (i-4)"
+role = "Member"
+period = "2018 — Present"
+
+[[boards]]
+org = "ISSA UK Chapter"
+role = "Member"
+period = "2016 — Present"
+
+[[credentials]]
+name = "GIAC Certified Forensic Analyst (GCFA)"
+issuer = "GIAC Certifications"
+note = "94% exam score"
+badge = "#16414 · Active"
+
+[[credentials]]
+name = "GIAC Certified Incident Handler (GCIH)"
+issuer = "GIAC Certifications"
+note = "96% exam score"
+badge = "#33867 · Active"
+
+[[credentials]]
+name = "Lethal Forensicator (SANS FOR508 Capstone)"
+issuer = "SANS Institute"
+note = "Winning forensic analysis of a simulated APT intrusion"
+badge = "Capstone Winner"
+
+[[credentials]]
+name = "CCIE Security"
+issuer = "Cisco"
+note = "Landmark certification"
+badge = "#22509"

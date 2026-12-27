@@ -1,0 +1,52 @@
+baseURL = "https://jamieb.com/"
+languageCode = "en-gb"
+title = "Jamie Brummell"
+enableRobotsTXT = true
+enableGitInfo = true
+disableKinds = ["taxonomy", "term"]
+
+[pagination]
+  pagerSize = 20
+
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = false
+  [markup.highlight]
+    style = "github-dark"
+    noClasses = false
+
+[menu]
+  [[menu.main]]
+    name = "Home"
+    url = "/"
+    weight = 10
+  [[menu.main]]
+    name = "About"
+    url = "/about/"
+    weight = 20
+  [[menu.main]]
+    name = "Writing & Press"
+    url = "/writing/"
+    weight = 30
+
+[params]
+  name = "Jamie Brummell"
+  role = "Founder & CTO, Socura"
+  location = "Manchester, UK"
+  tagline = "Cyber security founder and CTO building cloud-native Managed Detection and Response at Socura."
+  description = "Jamie Brummell — Founder and CTO at Socura. Over 25 years in cyber security architecture, detection engineering, DFIR, and security operations."
+  portraitWebp = "/images/jamie-brummell.webp"
+  portraitJpg = "/images/jamie-brummell.jpg"
+  prEmail = "pr@socura.co.uk"
+
+  [params.social]
+    socura = "https://socura.co.uk"
+    linkedin = "https://www.linkedin.com/in/jamiebrummell/"
+    bluesky = "https://bsky.app/profile/jamieb.com"
+    github = "https://github.com/jamie-b"
+    medium = "https://medium.com/@jamiebrummell"
+
+[outputs]
+  home = ["HTML", "RSS"]
+  section = ["HTML", "RSS"]

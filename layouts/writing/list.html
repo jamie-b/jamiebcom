@@ -1,0 +1,90 @@
+{{ define "main" }}
+{{- $allItems := slice -}}
+
+{{- range .RegularPages -}}
+  {{- $item := dict
+    "title" .Title
+    "date" (.Date.Format "2006-01-02")
+    "display_date" (.Date.Format "Jan 2006")
+    "category" "writing"
+    "publication" "jamieb.com"
+    "url" .RelPermalink
+    "external" false
+    "summary" (.Params.summary | default .Summary | plainify)
+  -}}
+  {{- $allItems = $allItems | append $item -}}
+{{- end -}}
+
+{{- range .Site.Data.appearances.items -}}
+  {{- $item := dict
+    "title" .title
+    "date" .date
+    "display_date" .display_date
+    "category" .category
+    "publication" .publication
+    "url" (.url | default "")
+    "external" true
+    "summary" .summary
+  -}}
+  {{- $allItems = $allItems | append $item -}}
+{{- end -}}
+
+{{- $sorted := sort $allItems "date" "desc" -}}
+
+<section class="page-header">
+  <div class="container">
+    <p class="eyebrow eyebrow-accent">Archive</p>
+    <h1>{{ .Title }}</h1>
+    {{- with .Params.description }}
+    <p>{{ . }}</p>
+    {{- end }}
+  </div>
+</section>
+
+<section class="container">
+  <div class="filter-bar">
+    <div class="filter-tabs" role="group" aria-label="Filter archive by type">
+      <button class="filter-tab" type="button" data-filter="all" aria-pressed="true">All</button>
+      <button class="filter-tab" type="button" data-filter="writing" aria-pressed="false">Writing</button>
+      <button class="filter-tab" type="button" data-filter="press" aria-pressed="false">Press</button>
+      <button class="filter-tab" type="button" data-filter="speaking" aria-pressed="false">Speaking</button>
+    </div>
+    <div id="appearances-count" class="filter-count">{{ len $sorted }} items</div>
+  </div>
+
+  <ul id="appearances-list" class="editorial-list">
+    {{- range $sorted }}
+    <li class="editorial-item" data-category="{{ .category }}">
+      {{- if .url }}
+        {{- if .external }}
+        <a class="editorial-row" href="{{ .url }}" target="_blank" rel="noopener noreferrer">
+        {{- else }}
+        <a class="editorial-row" href="{{ .url }}">
+        {{- end }}
+      {{- else }}
+      <div class="editorial-row">
+      {{- end }}
+        <span class="row-date">{{ .display_date }}</span>
+        <div class="row-body">
+          <div class="row-title">{{ .title }}</div>
+          {{- with .summary }}
+          <div class="row-summary">{{ . }}</div>
+          {{- end }}
+        </div>
+        <div class="row-meta">
+          <span class="row-tag">{{ .category }}</span>
+          <span class="row-source">{{ .publication }}</span>
+          {{- if .url }}
+          <span class="row-arrow" aria-hidden="true">{{ if .external }}&#8599;{{ else }}&rarr;{{ end }}</span>
+          {{- end }}
+        </div>
+      {{- if .url }}
+      </a>
+      {{- else }}
+      </div>
+      {{- end }}
+    </li>
+    {{- end }}
+  </ul>
+</section>
+{{ end }}

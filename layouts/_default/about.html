@@ -1,0 +1,140 @@
+{{ define "main" }}
+<section class="page-header">
+  <div class="container">
+    <p class="eyebrow eyebrow-accent">About &amp; Experience</p>
+    <h1>{{ .Title }}</h1>
+  </div>
+</section>
+
+<section class="container">
+  <div class="about-intro">
+    <div class="about-prose prose">
+      {{ .Content }}
+    </div>
+    <picture>
+      <source srcset="{{ .Site.Params.portraitWebp }}" type="image/webp">
+      <img class="about-portrait" src="{{ .Site.Params.portraitJpg }}" alt="Jamie Brummell" width="200" height="200">
+    </picture>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="experience-heading">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-title-group">
+        <span class="section-index">01</span>
+        <h2 id="experience-heading" class="section-heading">Career History</h2>
+      </div>
+    </div>
+
+    <ol class="timeline">
+      {{- range .Site.Data.profile.experience }}
+      <li class="timeline-item">
+        <div class="timeline-period">{{ .period }}</div>
+        <div>
+          <h3 class="timeline-org">{{ .company }}</h3>
+          <div class="timeline-role">{{ .role }}</div>
+          {{- if .summary }}
+          <p class="timeline-desc">{{ .summary }}</p>
+          {{- end }}
+          {{- if .subroles }}
+          <ul class="timeline-subroles">
+            {{- range .subroles }}
+            <li>
+              <span class="sub-period">{{ .period }}</span>
+              <span>{{ .title }}</span>
+            </li>
+            {{- end }}
+          </ul>
+          {{- end }}
+        </div>
+      </li>
+      {{- end }}
+    </ol>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="credentials-heading">
+  <div class="container">
+    <div class="two-col">
+      <div>
+        <div class="section-header">
+          <div class="section-title-group">
+            <span class="section-index">02</span>
+            <h2 id="credentials-heading" class="section-heading">Advisory &amp; Community</h2>
+          </div>
+        </div>
+        <ul class="compact-list">
+          {{- range .Site.Data.profile.boards }}
+          <li>
+            <div>
+              <div class="compact-primary">{{ .org }}</div>
+              <div class="compact-secondary">{{ .role }}</div>
+            </div>
+            <span class="compact-code">{{ .period }}</span>
+          </li>
+          {{- end }}
+        </ul>
+      </div>
+
+      <div>
+        <div class="section-header">
+          <div class="section-title-group">
+            <span class="section-index">03</span>
+            <h2 class="section-heading">Credentials</h2>
+          </div>
+        </div>
+        <ul class="compact-list">
+          {{- range .Site.Data.profile.credentials }}
+          <li>
+            <div>
+              <div class="compact-primary">{{ .name }}</div>
+              <div class="compact-secondary">{{ .issuer }}{{ with .note }} &middot; {{ . }}{{ end }}</div>
+            </div>
+            <span class="compact-code">{{ .badge }}</span>
+          </li>
+          {{- end }}
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="speaker-bio-heading">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-title-group">
+        <span class="section-index">04</span>
+        <h2 id="speaker-bio-heading" class="section-heading">Speaker &amp; Press Bio</h2>
+      </div>
+    </div>
+
+    <div class="bio-box">
+      <div class="bio-box-header">
+        <span class="eyebrow" style="margin: 0;">Third-person bio &middot; ready for programmes &amp; media</span>
+        <button id="copy-bio-btn" class="btn copy-btn" type="button">Copy bio</button>
+      </div>
+      <div id="speaker-bio-text" class="bio-box-text">
+        {{- range .Site.Data.profile.speaker_bio }}
+        <p>{{ . }}</p>
+        {{- end }}
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="about-enquiries-heading">
+  <div class="container">
+    <div class="enquiry-band">
+      <div>
+        <h2 id="about-enquiries-heading">Get in touch</h2>
+        <p>For speaking invitations, advisory discussions, or press commentary, reach out via LinkedIn or Socura's media desk.</p>
+      </div>
+      <div class="enquiry-actions">
+        <a class="btn btn-primary" href="{{ .Site.Params.social.linkedin }}" target="_blank" rel="noopener noreferrer">LinkedIn &#8599;</a>
+        <a class="btn" href="mailto:{{ .Site.Params.prEmail }}">{{ .Site.Params.prEmail }}</a>
+      </div>
+    </div>
+  </div>
+</section>
+{{ end }}

@@ -1,21 +1,13 @@
-<!DOCTYPE html>
-<html lang="{{ .Site.LanguageCode }}">
-	<head>
-		<title> {{ .Site.Title }} </title> 
-
-		{{ partial "head.html" . }}
-
-	</head>
-	<body>
-		{{ partial "header.html" . }}
-		<div class="container wrapper">
-			<h1>Uhm... WHAT?</h1>
-			<div class="post-content">
-				<p>Looks like you're lost. This page doesn't exist</p>
-			</div>
-			<div class="push"></div>
-		</div>
-		{{ partial "footer.html" . }}
-	</body>
-</html>
-
+{{ define "main" }}
+<section class="container">
+  <div class="not-found">
+    <div class="not-found-code">404 &middot; NOT FOUND</div>
+    <h1>Page not found</h1>
+    <p>That page doesn't exist or has moved. You can head back to the homepage or browse the writing and press archive.</p>
+    <div class="enquiry-actions" style="margin-top: 1.5rem;">
+      <a class="btn btn-primary" href="/">Go home</a>
+      <a class="btn" href="/writing/">Writing &amp; Press</a>
+    </div>
+  </div>
+</section>
+{{ end }}

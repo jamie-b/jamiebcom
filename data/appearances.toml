@@ -1,0 +1,189 @@
+[[items]]
+title = "Introducing Socura Exposure Management"
+date = "2027-01-14"
+display_date = "Jan 2027"
+category = "speaking"
+publication = "Socura Webinar"
+url = "https://socura.co.uk/press-releases/exclusive-ems-webinar"
+summary = "Co-hosting a customer session with Threat Intelligence Lead Anne Heim on prioritising real-world exposures alongside 24/7 MDR."
+featured = false
+
+[[items]]
+title = "What Is Exposure Management in Cyber Security? A UK Guide"
+date = "2026-12-14"
+display_date = "Dec 2026"
+category = "press"
+publication = "Socura"
+url = "https://socura.co.uk/blogs/what-is-exposure-management"
+summary = "Quoted on AI accelerating cyber attacks and why getting security fundamentals right through continuous exposure management matters."
+featured = false
+
+[[items]]
+title = "What the National Cyber Action Plan means for UK organisations"
+date = "2026-12-09"
+display_date = "Dec 2026"
+category = "writing"
+publication = "Socura"
+url = "https://socura.co.uk/blogs/national-cyber-action-plan"
+summary = "Analysis of the UK government's 2026 National Cyber Action Plan, public-sector ransomware payment ban, mandatory reporting, and practical readiness steps."
+featured = true
+
+[[items]]
+title = "Socura achieves Palo Alto Networks MSSP Innovator status"
+date = "2026-11-27"
+display_date = "Nov 2026"
+category = "press"
+publication = "Socura"
+url = "https://socura.co.uk/press-releases/palo-alto-networks-mssp-innovator"
+summary = "Quoted on Socura's seven-year Palo Alto Networks partnership, Cortex XSIAM Advanced Specialization, and analyst-led MDR."
+featured = true
+
+[[items]]
+title = "Socura named #3 Fastest-growing and #2 Emerging MSSP globally in 2026"
+date = "2026-11-19"
+display_date = "Nov 2026"
+category = "press"
+publication = "Socura / MSSP Alert"
+url = "https://socura.co.uk/press-releases/socura-named-top-3-fastest-growing-and-emerging-mssp-2026"
+summary = "Socura named highest-ranked UK provider on both MSSP Alert 2026 Prestige Lists and 92nd in the global Top 250."
+featured = false
+
+[[items]]
+title = "Andrew Kays & Jamie Brummell — LDC Top 50 Most Ambitious Business Leaders"
+date = "2026-10-08"
+display_date = "Oct 2026"
+category = "press"
+publication = "LDC / The Times"
+url = "https://www.ldc.co.uk/top-50/andrew-kays-and-jamie-brummell/"
+summary = "Joint feature profile and Q&A on building high-trust remote security teams, Feedback Fridays, CymruSOC, and Socura's long-term ambition."
+featured = true
+
+[[items]]
+title = "EY Entrepreneur Of The Year 2026 UK Regional Finalists"
+date = "2026-04-28"
+display_date = "Apr 2026"
+category = "press"
+publication = "EY UK"
+url = "https://www.ey.com/en_uk/newsroom/2026/04/ey-entrepreneur-of-the-year-2026-regional-finalists"
+summary = "Named joint South region finalists alongside Socura CEO Andrew Kays in the EY Entrepreneur Of The Year 2026 UK programme."
+featured = false
+
+[[items]]
+title = "Cyber Security in Financial Services Summit 2025"
+date = "2025-11-27"
+display_date = "Nov 2025"
+category = "speaking"
+publication = "Arena International"
+url = "https://www.arena-international.com/speaker/rodney-jess/"
+summary = "Speaker on managing cyber risk, AI-driven threats, and modern security operations across financial services."
+featured = false
+
+[[items]]
+title = "Mastering Detection Engineering"
+date = "2025-02-01"
+display_date = "2025"
+category = "speaking"
+publication = "Google Cloud Security"
+url = ""
+summary = "Joint live webinar with Google Cloud Security's Piergiorgio Di Giacomo covering practical strategies for detection engineering at scale."
+featured = false
+
+[[items]]
+title = "Socura Joins Google Cloud Partner Advantage as an MSSP Initiative Partner"
+date = "2024-11-26"
+display_date = "Nov 2024"
+category = "press"
+publication = "PR Newswire"
+url = "https://www.prnewswire.com/news-releases/socura-joins-google-cloud-partner-advantage-as-an-mssp-initiative-partner-302316410.html"
+summary = "Quoted on pairing Google SecOps with Socura's UK SOC analysts to detect and contain threats in minutes."
+featured = false
+
+[[items]]
+title = "CymruSOC Named Project of the Year at Computing Security Awards 2024"
+date = "2024-11-01"
+display_date = "2024"
+category = "press"
+publication = "Socura"
+url = "https://socura.co.uk/blogs/cymrusoc-named-project-of-the-year-at-computing-security-awards-2024"
+summary = "Quoted on delivering Wales' National Security Operations Centre and strengthening public-sector cyber resilience through a 'defend as one' model."
+featured = false
+
+[[items]]
+title = "Socura Announces DRAE: Detection Rule Automation Engine"
+date = "2024-04-18"
+display_date = "Apr 2024"
+category = "press"
+publication = "Socura"
+url = "https://socura.co.uk/press-releases/socura-announces-drae-detection-rule-automation-engine"
+summary = "Quoted on automating multi-platform Sigma detection rule translation and MITRE ATT&CK gap mapping across customer environments."
+featured = false
+
+[[items]]
+title = "Cisco hackers likely taking steps to avoid identification"
+date = "2023-10-24"
+display_date = "Oct 2023"
+category = "press"
+publication = "Computer Weekly"
+url = "https://www.computerweekly.com/news/366556912/Cisco-hackers-likely-taking-steps-to-avoid-identification"
+summary = "Expert commentary on Cisco IOS XE zero-day exploitation and threat actors pivoting from EDR-protected endpoints to internet-facing network appliances."
+featured = true
+
+[[items]]
+title = "Apple's Rapid Zero-Day Patch Causes Safari Issues, Users Say"
+date = "2023-07-11"
+display_date = "Jul 2023"
+category = "press"
+publication = "Dark Reading"
+url = "https://www.darkreading.com/endpoint-security/apple-rapid-zero-day-patch-causes-safari-issues"
+summary = "Quoted on Apple's CVE-2023-37450 Rapid Security Response rollout, silent mobile exploitation, Lockdown Mode, and practical mitigations."
+featured = true
+
+[[items]]
+title = "How to Build an Autonomic Security Operations Center (SOC)"
+date = "2022-02-22"
+display_date = "Feb 2022"
+category = "writing"
+publication = "Infosecurity Magazine"
+url = "https://www.infosecurity-magazine.com/opinions/how-to-build-an-autonomic-soc/"
+summary = "Opinion piece on cloud-scale telemetry, treating detection rules as software, and building an autonomic SOC without burning out analysts."
+featured = true
+
+[[items]]
+title = "Charting a Path Out of an Epidemic of Hidden Breaches"
+date = "2021-07-07"
+display_date = "Jul 2021"
+category = "writing"
+publication = "Infosecurity Magazine"
+url = "https://www.infosecurity-magazine.com/profile/jamie-brummell/"
+summary = "Opinion piece examining attacker dwell time, blind spots in traditional monitoring, and proactive threat detection."
+featured = false
+
+[[items]]
+title = "Detecting Windows User Account Control (UAC) bypass attempts"
+date = "2020-02-10"
+display_date = "Feb 2020"
+category = "writing"
+publication = "Medium"
+url = "https://medium.com/@jamiebrummell/detecting-windows-user-account-control-uac-bypass-attempts-8ef14509b91a"
+summary = "Technical detection engineering walkthrough for spotting MITRE ATT&CK UAC bypass techniques using Behavioural Indicators of Compromise."
+featured = false
+
+[[items]]
+title = "Hunting Evil on Windows hosts with Behavioural Indicators of Compromise"
+date = "2020-01-31"
+display_date = "Jan 2020"
+category = "writing"
+publication = "Medium"
+url = "https://medium.com/@jamiebrummell/hunting-evil-on-windows-hosts-with-behavioural-indicators-of-compromise-f3540b47c631"
+summary = "Translating SANS 'Hunt Evil' Windows process baselines into automated behavioural hunting rules in Cortex XDR."
+featured = false
+
+[[items]]
+title = "2017 Black Hat Europe NOC: Tales of Coverage and Compromise"
+date = "2018-01-08"
+display_date = "Jan 2018"
+category = "writing"
+publication = "Palo Alto Networks"
+url = "https://www.paloaltonetworks.com/blog/2018/01/2017-black-hat-europe-noc-tales-coverage-compromise/"
+summary = "Co-authored post detailing network defence and live incident investigations — including crypto-mining and Sofacy/APT28 C2 traffic — from the Black Hat Europe NOC in London."
+featured = false

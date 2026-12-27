@@ -1,10 +1,13 @@
-<footer class="footer text-center">
-<p>Copyright &copy; {{ now.Format "2006" }} {{ .Site.Params.Name }} -
-<span class="credit">
-	Powered by
-	<a target="_blank" href="https://gohugo.io">Hugo</a>
-	and
-	<a target="_blank" href="https://github.com/LordMathis/hugo-theme-nix/">Nix</a> theme.
-</span>
-</p>
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div class="footer-copy">&copy; {{ now.Year }} {{ .Site.Params.name }} &middot; {{ .Site.Params.location }}</div>
+    <div class="footer-links">
+      <a href="{{ .Site.Params.social.socura }}" target="_blank" rel="noopener noreferrer">Socura</a>
+      <a href="{{ .Site.Params.social.linkedin }}" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      <a href="{{ .Site.Params.social.bluesky }}" target="_blank" rel="noopener noreferrer">Bluesky</a>
+      <a href="{{ .Site.Params.social.github }}" target="_blank" rel="noopener noreferrer">GitHub</a>
+      <a href="{{ .Site.Params.social.medium }}" target="_blank" rel="noopener noreferrer">Medium</a>
+      <a href="/index.xml">RSS</a>
+    </div>
+  </div>
 </footer>
